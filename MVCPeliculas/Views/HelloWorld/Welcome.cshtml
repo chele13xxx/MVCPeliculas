@@ -1,0 +1,13 @@
+﻿<h1>Bienvenido</h1>
+<p>@("Hola " + ViewData["nombreCompleto"])</p>
+<p>veces mostrado = @ViewData["numVeces"]</p>
+
+<ul>
+    @{
+        int numVeces = (int)ViewData["numVeces"];
+        for (int i = 0; i < numVeces; i++)
+        {
+            <li>@ViewData["nombreCompleto"]</li>
+        }
+    }
+</ul>
